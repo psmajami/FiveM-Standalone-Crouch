@@ -1,4 +1,6 @@
-# FiveM Standalone Crouch Script
+# FiveM Standalone Crouch
+
+![Crouch Preview](preview.png)
 
 A lightweight, standalone crouch script for FiveM that allows players to toggle crouching using a keybind or a chat command.
 
