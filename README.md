@@ -10,7 +10,7 @@ A lightweight, standalone crouch script for FiveM that allows players to toggle 
 
 ## Default Controls & Commands
 - **Keybind:** `C` (can be changed in `client.lua` or in-game GTA V keybind settings)
-- **Command:** `/cucni` (can be changed as well in `client.lua`)
+- **Command:** `/crouch` (can be changed as well in `client.lua`)
 
 ## Installation
 1. Download this repository into your server's `resources` folder.
