@@ -1,7 +1,7 @@
 
 local crouched = false
 
-RegisterCommand('cucni', function()  -- change command name if you want to
+RegisterCommand('crouch', function()  -- change command name if you want to
     local ped = PlayerPedId()
 
     if not DoesEntityExist(ped) or IsEntityDead(ped) then return end
@@ -25,7 +25,7 @@ RegisterCommand('cucni', function()  -- change command name if you want to
     end
 end, false)
 
-RegisterKeyMapping('cucni', 'Crouch / Stand', 'keyboard', 'C')   -- change key if you want to
+RegisterKeyMapping('crouch', 'Crouch / Stand', 'keyboard', 'C')   -- change key if you want to
 
 CreateThread(function()
     while true do
